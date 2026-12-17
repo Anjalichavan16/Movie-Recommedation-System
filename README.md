@@ -1,12 +1,18 @@
-# Movie-Recommedation-System
-
 # 🎬 CineMatch – AI-Powered Movie Recommendation System
 
 CineMatch is an AI-powered Movie Recommendation System that helps users discover similar movies based on their interests.
 
 The system uses **TF-IDF Vectorization** and **Cosine Similarity** to recommend movies based on genre, actors, directors, music directors, and other movie attributes.
 
-## 🚀 Features
+## 🚀 Live Demo
+
+**Explore CineMatch:**  
+[Click Here to Open Live Application](https://cinematch-anjali-nz7faru2spcnpiznpyzh4b.streamlit.app/)
+
+**API Documentation:**  
+[FastAPI Swagger Documentation](https://cinematch-s7c2.onrender.com/docs)
+
+## ✨ Features
 
 - AI-based movie recommendations
 - Content-based filtering
@@ -101,7 +107,9 @@ uvicorn main:app --reload
 
 API Documentation:
 
+```text
 http://127.0.0.1:8000/docs
+```
 
 ### 8. Run Streamlit Application
 
@@ -113,7 +121,9 @@ streamlit run app.py
 
 Application URL:
 
+```text
 http://localhost:8501
+```
 
 ## 🧠 Machine Learning Approach
 
@@ -151,12 +161,10 @@ To build an interactive and intelligent movie recommendation platform that combi
 
 ## 👩‍💻 Developed By
 
-**Anjali Chavan**
-
+**Anjali Chavan**  
 AI & Machine Learning Developer
 
-[LinkedIn](https://www.linkedin.com/in/anjali-r-chavan/)
-
+[LinkedIn](https://www.linkedin.com/in/anjali-r-chavan/)  
 [GitHub](https://github.com/Anjalichavan16)
 
 ---
