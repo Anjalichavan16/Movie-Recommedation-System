@@ -24,6 +24,11 @@ st.set_page_config(
 load_dotenv()
 TMDB_API_KEY = os.getenv("TMDB_API_KEY")
 
+if not TMDB_API_KEY:
+    try:
+        TMDB_API_KEY = st.secrets["TMDB_API_KEY"]
+    except (KeyError, FileNotFoundError):
+        TMDB_API_KEY = None
 # ==========================================
 # LOAD DATA
 # ==========================================
