@@ -777,10 +777,9 @@ elif page == "Prediction":
                 try:
 
                     url = (
-                        "http://127.0.0.1:8000/recommend/"
-                        + quote(movie_name.strip(), safe="")
-                    )
-
+                            "https://cinematch-s7c2.onrender.com/recommend/"
+                             + quote(movie_name.strip(), safe="")
+                            )
                     response = requests.get(
                         url,
                         params={"n": n},
