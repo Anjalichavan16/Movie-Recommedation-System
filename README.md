@@ -26,6 +26,20 @@ The system uses **TF-IDF Vectorization** and **Cosine Similarity** to recommend 
 - Similarity score for recommendations
 - Searchable and downloadable dataset
 
+  ## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](Dashboard.jpg)
+
+### Dataset
+![Dataset](Dataset.jpg)
+
+### Visualizations
+![Visualizations](Visualisation.jpg)
+
+### Prediction
+![Prediction](Prediction.jpg)
+
 ## 🛠️ Technologies Used
 
 - Python
