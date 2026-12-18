@@ -75,13 +75,22 @@ st.markdown("""
     background: transparent;
 }
 
+/* Sidebar Background */
 [data-testid="stSidebar"] {
-    background: #10152E;
-    border-right: 1px solid #34345F;
+    background: #17132B !important;
+    border-right: 2px solid #7C3AED;
 }
 
+/* Sidebar Text */
 [data-testid="stSidebar"] * {
-    color: white;
+    color: #FFFFFF;
+}
+
+/* Sidebar Toggle Button */
+[data-testid="stSidebarCollapsedControl"] button {
+    background-color: #7C3AED !important;
+    color: white !important;
+    border-radius: 8px;
 }
 
 .hero {
